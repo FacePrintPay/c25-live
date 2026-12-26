@@ -1,80 +1,13 @@
 # c25-live
 
-- package-lock.json
-- package.json
-- run.sh
-- vercel.json
-- .aios/blueprint.md
-- .aios/manifest.json
-- Constellation25-v3.0-DEPLOY/run.sh
-- Constellation25-v3.0-DEPLOY/vercel.json
-- Constellation25-v3.0-DEPLOY/agents/andromeda-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/bootes-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/canismajor-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/cassiopeia-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/centauri-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/coronaborealis-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/cygnus-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/earth-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/github-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/hydra-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/jupiter-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/lynx-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/mars-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/mercury-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/moon-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/neptune-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/orion-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/perseus-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/pleiades-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/polaris-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/ranger-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/saturn-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/sirius-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/sun-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/uranus-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/ursamajor-agent.sh
-- Constellation25-v3.0-DEPLOY/agents/venus-agent.sh
-- Constellation25-v3.0-DEPLOY/bridge/c25-bridge.py
-- Constellation25-v3.0-DEPLOY/bridge/start.sh
-- Constellation25-v3.0-DEPLOY/constellation/manifest.json
-- Constellation25-v3.0-DEPLOY/constellation/vercel.json
-- Constellation25-v3.0-DEPLOY/docs/manifest.json
-- Constellation25-v3.0-DEPLOY/docs/vercel.json
-- agents/andromeda-agent.sh
-- agents/bootes-agent.sh
-- agents/canismajor-agent.sh
-- agents/cassiopeia-agent.sh
-- agents/centauri-agent.sh
-- agents/coronaborealis-agent.sh
-- agents/cygnus-agent.sh
-- agents/earth-agent.sh
-- agents/github-agent.sh
-- agents/hydra-agent.sh
-- agents/jupiter-agent.sh
-- agents/lynx-agent.sh
-- agents/mars-agent.sh
-- agents/mercury-agent.sh
-- agents/moon-agent.sh
-- agents/neptune-agent.sh
-- agents/orion-agent.sh
-- agents/perseus-agent.sh
-- agents/pleiades-agent.sh
-- agents/polaris-agent.sh
-- agents/ranger-agent.sh
-- agents/saturn-agent.sh
-- agents/sirius-agent.sh
-- agents/sun-agent.sh
-- agents/uranus-agent.sh
-- agents/ursamajor-agent.sh
-- agents/venus-agent.sh
-- bridge/c25-bridge.py
-- bridge/start.sh
-- constellation/manifest.json
-- constellation/vercel.json
-- docs/manifest.json
-- docs/vercel.json
-- prompts/aios_core.md
-- scripts/aios_bootstrap.sh
-## Parental Context
-- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
+c25-live — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 0 verified DB capabilities and 99 tracked modules with RPA + NLP build automation.
+
+## 5-Stage RPA + NLP Build Flow
+1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
+2. NLP Analysis & Biometric Auth (FacePrintPay)
+3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
+4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
+5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
+
+## Entrypoints
+- `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
